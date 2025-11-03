@@ -1,0 +1,80 @@
+.profilepitcure {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 2px solid  #f97300;
+    background-image: initial;
+    background-position-x: initial;
+    
+    
+    
+}
+
+.business-card {
+    width: 400px;
+    padding: 20px;
+    border: 1px dotted  #1a1401;
+    border-radius: 10px;
+    font-family: 'Bangers', cursive;
+    background-color: #f9f9f9;
+    display: flex;
+    justify-content: space-around;
+    background-color:  #ffca16;
+    color: #f97300;
+    height: 150px;
+    border-bottom: #f97300 solid 10px;
+    
+    
+}
+
+.card-header {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid  #f97300;
+    border-radius: 10px;
+    height: 150px;
+    width: 220px;
+   
+
+
+}
+.name {
+    font-size: 34px;
+    margin: 10px 0 5px 0;
+}
+.title {
+    font-size: 18px;
+    margin: 0 0 5px 0;
+}
+.address {
+    font-size: 14px;
+    margin: 5px 0;
+}
+.body {
+    font-size: 16px;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    flex-direction: column;
+    
+    
+    
+}
+/* .footer {
+   width: 400px;
+   padding: 20px;
+    
+    /* border: 1px dotted  #1a1401; */
+    /* border-radius: 10px;
+    font-family: 'Bangers', cursive;
+
+    
+    
+    background-color:  #f97300;
+    margin-top: -40px;
+    height: 0px;
+     */
+/* } */ 
